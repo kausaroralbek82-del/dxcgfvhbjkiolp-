@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "956646770202",
+    "project_id": "yandexbooks",
+    "storage_bucket": "yandexbooks.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:956646770202:android:fe8c0f0a2159e2112ab3a3",
+        "android_client_info": {
+          "package_name": "com.kausar.yandexbooks"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "956646770202-jsecmnvh9fe7hblellknajqj1fmvu0r3.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.kausar.yandexbooks",
+            "certificate_hash": "e085c77f45d629e7f789b673a129866ee7215f6a"
+          }
+        },
+        {
+          "client_id": "956646770202-v7ftld6g1lboaolj5pr6o8fc40lndq64.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC3TH5T8v9zPTV4eZDsoU2R_8f_1o7_UrQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "956646770202-v7ftld6g1lboaolj5pr6o8fc40lndq64.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
